@@ -10,3 +10,9 @@ starwars %>%
   geom_col()
 
 
+# A scatter plot of height against mass with points coloured by species
+starwars %>%
+  ggplot(aes(x = height, y = mass, col = species)) +
+  geom_point()
+
+starwars %>% slice_max(mass)
