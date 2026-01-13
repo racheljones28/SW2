@@ -16,3 +16,8 @@ starwars %>%
   geom_point()
 
 starwars %>% slice_max(mass)
+
+
+starwars %>% ggplot(aes(x = mass, fill = gender)) +
+  geom_density(alpha = 0.8) +
+  scale_x_log10()
